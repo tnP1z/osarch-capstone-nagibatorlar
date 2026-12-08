@@ -1,26 +1,33 @@
 # Runbooks
 
-Three runbooks for the three most likely failures, named `01-<failure>.md`, `02-<failure>.md`, `03-<failure>.md`.
-Written so that somebody else can follow them — another team will test them in week 15.
+Three runbooks: one Windows failure, one Linux failure, one network failure.
+Named `01-<failure>.md`, `02-<failure>.md`, `03-<failure>.md`.
+At the defence the examiner causes one of these failures live, and a team member
+who did NOT write that runbook fixes it by following the runbook.
 
-Template for each runbook:
+Every runbook has exactly these five sections:
 
 ```
 # <Failure name>
 
-**Symptom:** what the user reports / what you see.
-**Affected:** which nodes, which users.
-**Before you start:** access and tools you need.
+## Symptom
+What the user sees and reports.
 
-## Diagnose
-1. Command → expected output → what it means.
+## Confirm
+Commands to run, with the output you expect when the fault is present.
 
 ## Fix
-1. …
+Exact commands, in order.
 
 ## Verify
-1. …
+How you know it is fixed.
 
-## If this did not work
-Escalate to … / try …
+## Escalate
+What to do if the fix doesn't work.
 ```
+
+| File | Failure | Author |
+|---|---|---|
+| 01-… | Windows: … | Tolganay |
+| 02-… | Linux: … | Marzhan |
+| 03-… | Network: … | Kadirzhan |
