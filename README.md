@@ -32,7 +32,7 @@ Roles agreed on: _24.11.2026_. Every member must be able to explain **every** pa
 |---|---|---|---|
 | Kadirzhan | @tnP1z | Infrastructure: VMs, network, SSH, Samba; architecture.md, deployment walkthrough; network runbook | Reviews Tolganay's Windows work |
 | Marzhan Amantay | @marzhanNagibator777 | Linux node; bash scripts (onboarding, inventory, scheduled backup); runbook for a Linux failure | Reviews Kadirzhan's infrastructure |
-| Tolganay Nursapa | @Tolganayy0806 | Windows node; PowerShell onboarding script; `docs/hardware-standard.md`; runbook for a Windows failure | Reviews Marzhan's Linux work |
+| Tolganay Nursapa | @Tolganayy0806 | Windows node; PowerShell scripts (onboarding, inventory); hardware standard; runbook for a Windows failure | Reviews Marzhan's Linux work |
 
 ## Who did what
 
