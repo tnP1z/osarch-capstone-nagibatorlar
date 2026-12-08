@@ -30,7 +30,7 @@ Roles agreed on: _24.11.2026_. Every member must be able to explain **every** pa
 
 | Member | GitHub | Primary responsibility | Secondary (reviews) |
 |---|---|---|---|
-| Kadirzhan | @tnP1z | Infrastructure: VMs, hypervisor, network; `docs/architecture.md`, `evidence/deployment-walkthrough.md`; runbook for network/VM failure | Reviews Tolganay's Windows work |
+| Kadirzhan | @tnP1z | Infrastructure: VMs, network, SSH, Samba; architecture.md, deployment walkthrough; network runbook | Reviews Tolganay's Windows work |
 | Marzhan Amantay | @marzhanNagibator777 | Linux node; bash scripts (inventory collection, scheduled maintenance); `scripts/bash/README.md`; runbook for a Linux failure | Reviews Kadirzhan's infrastructure |
 | Tolganay Nursapa | @Tolganayy0806 | Windows node; PowerShell onboarding script; `docs/hardware-standard.md`; runbook for a Windows failure | Reviews Marzhan's Linux work |
 
