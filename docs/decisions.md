@@ -48,3 +48,11 @@ Template:
 **Chose:** Samba
 **Why:** one service covers three requirements: Windows users open the share as \\lnx01\shared, the onboarding script gives each new user a personal folder on it, and the backup script backs it up.
 **Cost:** Samba has more settings and permissions to get wrong than a static nginx page, and SMB traffic is unencrypted by default on the internal network.
+
+## Decision 5: Ubuntu Server 24.04 and Windows 11
+**Date:** 08.12.2026
+**Author:** Marzhan
+**Considered:** Ubuntu Server 24.04, Debian 12; Windows 10, Windows 11
+**Chose:** Ubuntu Server 24.04 LTS without a desktop; Windows 11
+**Why:** Ubuntu 24.04 is the version used in the course labs and is supported until 2029. No desktop keeps the Linux VM at 1–2 GB RAM so both VMs fit on one laptop. Windows 11 matches the demo laptop and is what a startup would buy today; Windows 10 no longer gets free security updates since October 2025.
+**Cost:** Ubuntu without a desktop is managed only from the command line. Windows 11 needs a virtual TPM in VMware (which encrypts part of the VM files) and at least 4 GB RAM, more than Windows 10.
