@@ -10,3 +10,4 @@ Add an entry every time you work on the project: who, what, how long, what went 
 | 08.12.2026 | Kadirzhan | Logged decisions 2–4, drafted architecture | 1 h | Week 10 milestone was late |
 | 08.12.2026 | Marzhan | Updated runbook template, logged OS decision | | |
 | 08.12.2026 | Tolganay | Updated hardware standard template and role | | |
+| 10.12.2026 | Kadirzhan | Downloading ISOs, logged decision 6 (Windows edition, language) | | Slow internet: ISOs ~10 GB in total |
