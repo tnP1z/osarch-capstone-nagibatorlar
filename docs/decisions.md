@@ -56,3 +56,12 @@ Template:
 **Chose:** Ubuntu Server 24.04 LTS without a desktop; Windows 11
 **Why:** Ubuntu 24.04 is the version used in the course labs and is supported until 2029. No desktop keeps the Linux VM at 1–2 GB RAM so both VMs fit on one laptop. Windows 11 matches the demo laptop and is what a startup would buy today; Windows 10 no longer gets free security updates since October 2025.
 **Cost:** Ubuntu without a desktop is managed only from the command line. Windows 11 needs a virtual TPM in VMware (which encrypts part of the VM files) and at least 4 GB RAM, more than Windows 10.
+
+
+## Decision 6: Windows 11 Pro and English as the system language on all nodes
+**Date:** 10.12.2026
+**Author:** Kadirzhan
+**Considered:** Windows 11 Home, Windows 11 Pro, Windows 11 LTSC; English or Russian system language
+**Chose:** Windows 11 Pro (unactivated, from the official Microsoft ISO), English (United States) on both nodes
+**Why:** Pro has the Local Users and Groups console and Group Policy, which we need for the staff/admins groups; Home does not. LTSC is only a 90-day evaluation. Built-in group names depend on the system language (Administrators vs Администраторы), so the scripts would break on a node in another language; one language everywhere keeps them portable.
+**Cost:** the unactivated copy shows an "Activate Windows" watermark and limits personalisation; a real company would buy Pro licences. Russian-speaking users would get an English interface.
